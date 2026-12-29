@@ -3,7 +3,7 @@
 
 <h1 align="center">
   <a href="https://github.com/KareemArafat">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Kareem+Arafat;Flutter+Developer&center=true&size=30&color=ffffff">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Kareem+Arafat;Flutter+Developer&center=true&size=30&color=2196F3">
   </a>
 </h1>
 
